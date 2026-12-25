@@ -1,0 +1,9 @@
+# Dependency inventory from source; versions not yet validated.
+torch
+numpy
+pandas
+scikit-learn
+biopython
+tqdm
+transformers
+# Install RNA-FM separately following its official instructions.

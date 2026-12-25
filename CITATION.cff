@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the associated preprint when using this software."
+title: sORF-Trans2MS
+type: software
+authors:
+  - family-names: "He"
+    given-names: "Jiapeng"
+  - family-names: "Sui"
+    given-names: "Jingchen"
+  - family-names: "Chen"
+    given-names: "Qiufen"
+  - family-names: "Hu"
+    given-names: "Hailiang"
+  - family-names: "Tan"
+    given-names: "Chris Soon Heng"
+repository-code: https://github.com/stevencapeng/sORF_Trans2MS
+preferred-citation:
+  type: article
+  title: "sORF-Trans2MS: a two-module deep learning framework for sORF translation and MS-supported microprotein prediction"
+  authors:
+    - family-names: "He"
+      given-names: "Jiapeng"
+    - family-names: "Sui"
+      given-names: "Jingchen"
+    - family-names: "Chen"
+      given-names: "Qiufen"
+    - family-names: "Hu"
+      given-names: "Hailiang"
+    - family-names: "Tan"
+      given-names: "Chris Soon Heng"
+  doi: 10.64898/2026.09.29.755517
+  journal: bioRxiv
+  year: 2026
