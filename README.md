@@ -1,7 +1,5 @@
-# sORF_Trans2MS
-sORF-Trans2MS is a two-module deep learning framework for predicting Ribo-seq-supported sORF translation and MS-supported microproteins using RNA and protein language model representations.
 
-<div align="center">
+<div>
 
 # sORF-Trans2MS
 
@@ -57,7 +55,7 @@ git clone https://github.com/stevencapeng/sORF_Trans2MS.git
 cd sORF_Trans2MS
 ```
 
-The research implementation uses Python, PyTorch, [RNA-FM](https://github.com/ml4bio/RNA-FM) and [ESM-2](https://github.com/facebookresearch/esm). The reported experiments used Linux and an NVIDIA RTX 3090 (24 GB). A pinned environment and standalone inference interface have not yet been verified.
+The research implementation uses Python, PyTorch, [RNA-FM](https://github.com/ml4bio/RNA-FM) and [ESM-2](https://github.com/facebookresearch/esm). The reported experiments used Linux and an NVIDIA RTX 3090 (24 GB).
 
 ### Input and output
 
